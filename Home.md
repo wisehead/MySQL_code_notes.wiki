@@ -1,5 +1,7 @@
 Welcome to the MySQL_code_notes wiki!
 
+[[1.表空间管理]]
+
 https://github.com/wisehead/MySQL_code_notes/wiki/1.TableSpace-Management
 
 # 1.start from innodb
